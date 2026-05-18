@@ -1,0 +1,14 @@
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\bin\Debug\net10.0-windows\Arquivo for dataset.exe
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\bin\Debug\net10.0-windows\Arquivo for dataset.deps.json
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\bin\Debug\net10.0-windows\Arquivo for dataset.runtimeconfig.json
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\bin\Debug\net10.0-windows\Arquivo for dataset.dll
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\bin\Debug\net10.0-windows\Arquivo for dataset.pdb
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.AssemblyInfoInputs.cache
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.AssemblyInfo.cs
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.csproj.CoreCompileInputs.cache
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.dll
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\refint\Arquivo for dataset.dll
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.pdb
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\Arquivo for dataset.genruntimeconfig.cache
+C:\Users\ISLLANUSER\Documents\Arquivo for dataset\obj\Debug\net10.0-windows\ref\Arquivo for dataset.dll
